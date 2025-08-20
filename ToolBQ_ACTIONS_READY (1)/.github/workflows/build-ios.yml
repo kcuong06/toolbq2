@@ -1,0 +1,60 @@
+name: Build iOS (Tool BQ)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set WorkerBaseURL (optional)
+        if: env.PLIST_WORKER_BASE_URL != ''
+        run: /usr/libexec/PlistBuddy -c "Set :WorkerBaseURL $PLIST_WORKER_BASE_URL" ios/ToolBQ/Info.plist
+        env:
+          PLIST_WORKER_BASE_URL: ${{ secrets.PLIST_WORKER_BASE_URL }}
+
+      - name: Xcode version
+        run: xcodebuild -version
+
+      - name: Create ExportOptions.plist (App Store)
+        run: |
+          cat > ExportOptions.plist <<'PLIST'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store</string>
+            <key>uploadSymbols</key><true/>
+          </dict></plist>
+          PLIST
+
+      - name: Build & Archive
+        run: |
+          xcodebuild -scheme ToolBQ -project ios/ToolBQ.xcodeproj \
+            -configuration Release -destination "generic/platform=iOS" \
+            clean archive -archivePath $PWD/build/ToolBQ.xcarchive
+
+      - name: Export IPA
+        run: |
+          xcodebuild -exportArchive -archivePath $PWD/build/ToolBQ.xcarchive \
+            -exportOptionsPlist ExportOptions.plist -exportPath $PWD/build
+
+      - name: Upload artifact (.ipa)
+        uses: actions/upload-artifact@v4
+        with:
+          name: ToolBQ-ipa
+          path: build/*.ipa
+
+      - name: Upload to TestFlight
+        uses: apple-actions/upload-testflight-build@v1
+        with:
+          app-type: ios
+          bundle-id: com.khaccuong.toolbq
+          issuer-id: ${{ secrets.ASC_ISSUER_ID }}
+          api-key-id: ${{ secrets.ASC_KEY_ID }}
+          api-private-key: ${{ secrets.ASC_API_KEY_P8 }}
+          app-path: build/*.ipa
