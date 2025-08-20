@@ -1,0 +1,230 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		B478238BAC21494AA0FFEC55 /* ToolBQApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9524C2CD8EAA46498B8728C3 /* ToolBQApp.swift */; };
+		84E8DB6968E74CA68732EA43 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634D880632C44BBF8EB5F48E /* ContentView.swift */; };
+		85D906E2892347049A18694F /* VideoEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A46C1E4FDE0A4832BB121220 /* VideoEditor.swift */; };
+		081258B8611D43309E504FCC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B17C6DB6F12344DA8403940A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		9524C2CD8EAA46498B8728C3 /* ToolBQApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolBQApp.swift; sourceTree = "<group>"; };
+		634D880632C44BBF8EB5F48E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A46C1E4FDE0A4832BB121220 /* VideoEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoEditor.swift; sourceTree = "<group>"; };
+		4CDED5F1B4B94A619F630B70 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B17C6DB6F12344DA8403940A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		12944FBC884444BC85005052 /* ToolBQ.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToolBQ.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7EF169513D69439A8AAC0936 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		91A960E7E4C44F6E99BD8FEF = {
+			isa = PBXGroup;
+			children = (
+				BDDD3BB2F5214D2AB4D3EF12 /* ToolBQ */,
+				95952DF786494803ACA59423 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		95952DF786494803ACA59423 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				12944FBC884444BC85005052 /* ToolBQ.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BDDD3BB2F5214D2AB4D3EF12 /* ToolBQ */ = {
+			isa = PBXGroup;
+			children = (
+				9524C2CD8EAA46498B8728C3 /* ToolBQApp.swift */,
+				634D880632C44BBF8EB5F48E /* ContentView.swift */,
+				A46C1E4FDE0A4832BB121220 /* VideoEditor.swift */,
+				4CDED5F1B4B94A619F630B70 /* Info.plist */,
+				B17C6DB6F12344DA8403940A /* Assets.xcassets */,
+			);
+			path = ToolBQ;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4A7FC20CBA9E4142BC2A8F8F /* ToolBQ */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 495F7E44DA924BE09538A4BA /* Build configuration list for PBXNativeTarget "ToolBQ" */;
+			buildPhases = (
+				858B9B3640EB45A4AC6BB916 /* Sources */,
+				7EF169513D69439A8AAC0936 /* Frameworks */,
+				21B90E13BE0E41F8BE410392 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ToolBQ;
+			productName = ToolBQ;
+			productReference = 12944FBC884444BC85005052 /* ToolBQ.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		04BB82B714EA4EB283145EFB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					4A7FC20CBA9E4142BC2A8F8F = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = C85B0BA42BF943E99BF0484C /* Build configuration list for PBXProject "ToolBQ" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 91A960E7E4C44F6E99BD8FEF;
+			productRefGroup = 95952DF786494803ACA59423 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4A7FC20CBA9E4142BC2A8F8F /* ToolBQ */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		21B90E13BE0E41F8BE410392 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				081258B8611D43309E504FCC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		858B9B3640EB45A4AC6BB916 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B478238BAC21494AA0FFEC55 /* ToolBQApp.swift in Sources */,
+				84E8DB6968E74CA68732EA43 /* ContentView.swift in Sources */,
+				85D906E2892347049A18694F /* VideoEditor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CB0E6BF874A04CA2A78D3754 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		0D15D47C09BF41E5BF0EACC4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		51F8584D672F4FE09416E2F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ToolBQ/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.khaccuong.toolbq;
+				PRODUCT_NAME = $(TARGET_NAME);
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		30AEBB62C0DD41C3AC2713E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ToolBQ/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.khaccuong.toolbq;
+				PRODUCT_NAME = $(TARGET_NAME);
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C85B0BA42BF943E99BF0484C /* Build configuration list for PBXProject "ToolBQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB0E6BF874A04CA2A78D3754 /* Debug */,
+				0D15D47C09BF41E5BF0EACC4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		495F7E44DA924BE09538A4BA /* Build configuration list for PBXNativeTarget "ToolBQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51F8584D672F4FE09416E2F1 /* Debug */,
+				30AEBB62C0DD41C3AC2713E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 04BB82B714EA4EB283145EFB /* Project object */;
+}

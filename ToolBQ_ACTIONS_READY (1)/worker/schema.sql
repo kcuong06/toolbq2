@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS licenses (
+  key TEXT PRIMARY KEY,
+  expireAt INTEGER NOT NULL,
+  maxDevices INTEGER NOT NULL DEFAULT 1,
+  devices TEXT NOT NULL DEFAULT '[]'
+);
